@@ -1,0 +1,221 @@
+[
+ {
+  "n": 1,
+  "cat": "hats",
+  "title": "Cap \u2014 Richardson 112",
+  "sell": "34.95",
+  "badges": [
+   "Embroidered logo",
+   "Trucker style",
+   "Uniform piece"
+  ],
+  "img": "assets/products/01.webp",
+  "desc": "The classic trucker cap, embroidered with the bus-and-sun mark. Embroidery holds up shift after shift, and the 112 is the cap drivers already know."
+ },
+ {
+  "n": 2,
+  "cat": "hats",
+  "title": "Flat-Bill Snapback \u2014 Yupoong 6089M",
+  "sell": "32.95",
+  "badges": [
+   "Embroidered logo",
+   "Flat bill"
+  ],
+  "img": "assets/products/02.jpg",
+  "desc": "Structured six-panel snapback with a flat bill \u2014 the sharper, street-style option in the hat lineup, embroidered with the mark."
+ },
+ {
+  "n": 3,
+  "cat": "hats",
+  "title": "Trucker Cap \u2014 Yupoong 5-Panel",
+  "sell": "29.95",
+  "badges": [
+   "Embroidered logo",
+   "5-panel"
+  ],
+  "img": "assets/products/03.jpg",
+  "desc": "A second trucker option at a lower cost than the Richardson \u2014 same embroidered mark, five-panel Yupoong build."
+ },
+ {
+  "n": 4,
+  "cat": "hats",
+  "title": "Classic Dad Cap \u2014 Yupoong",
+  "sell": "27.95",
+  "badges": [
+   "Embroidered logo",
+   "Dad cap"
+  ],
+  "img": "assets/products/04.jpg",
+  "desc": "The relaxed, unstructured everyday cap. Lowest cost in the hat lineup, embroidered with the bus-and-sun mark."
+ },
+ {
+  "n": 5,
+  "cat": "hats",
+  "title": "Vintage Dad Cap \u2014 Otto Cap 18-1248",
+  "sell": "29.95",
+  "badges": [
+   "Embroidered logo",
+   "Vintage wash"
+  ],
+  "img": "assets/products/05.jpg",
+  "desc": "The worn-in, vintage-wash version of the dad cap \u2014 soft from day one, embroidered with the mark."
+ },
+ {
+  "n": 6,
+  "cat": "hats",
+  "title": "Cuffed Beanie \u2014 Yupoong 1501KC",
+  "sell": "24.95",
+  "badges": [
+   "Embroidered logo",
+   "Cuffed knit"
+  ],
+  "img": "assets/products/06.jpg",
+  "desc": "For cold early starts and late-night drops. Ribbed cuffed knit with the mark embroidered on the cuff."
+ },
+ {
+  "n": 7,
+  "cat": "hats",
+  "title": "Bucket Hat \u2014 Big Accessories BX003",
+  "sell": "29.95",
+  "badges": [
+   "Embroidered logo",
+   "Sun shade"
+  ],
+  "img": "assets/products/07.jpg",
+  "desc": "Full shade for long days in the California sun, with the mark embroidered on the front."
+ },
+ {
+  "n": 8,
+  "cat": "shirts",
+  "title": "Hawaiian Shirt",
+  "sell": "39.95",
+  "badges": [
+   "All-over logo print",
+   "Signature piece",
+   "Uniform piece"
+  ],
+  "img": "assets/products/08.jpg",
+  "desc": "The California Deliverin' signature. The paisley badge and 60s artwork print edge to edge \u2014 the shirt people remember you by at the door."
+ },
+ {
+  "n": 9,
+  "cat": "shirts",
+  "title": "T-Shirt \u2014 Gildan 5000",
+  "sell": "24.95",
+  "badges": [
+   "Logo print",
+   "Everyday tee",
+   "Uniform piece"
+  ],
+  "img": "assets/products/09.jpg",
+  "desc": "The workhorse tee with the paisley badge printed on the front. Cheap enough to wear on shift every day, priced so there's real money in every sale."
+ },
+ {
+  "n": 10,
+  "cat": "shirts",
+  "title": "Long-Sleeve T-Shirt \u2014 Gildan 5400",
+  "sell": "24.95",
+  "badges": [
+   "Logo print",
+   "Long sleeve"
+  ],
+  "img": "assets/products/10.jpg",
+  "desc": "The tee with sleeves \u2014 sun cover on day shifts, an extra layer on night ones, badge printed on the front."
+ },
+ {
+  "n": 11,
+  "cat": "shirts",
+  "title": "Tank Top \u2014 Zuni ZS1003",
+  "sell": "19.95",
+  "badges": [
+   "Logo print",
+   "Summer weight"
+  ],
+  "img": "assets/products/11.jpg",
+  "desc": "The summer-heat option \u2014 lightest item in the catalogue, badge printed on the front."
+ },
+ {
+  "n": 12,
+  "cat": "hoodies",
+  "title": "Hoodie \u2014 Gildan 18500",
+  "sell": "29.95",
+  "badges": [
+   "Logo print",
+   "Best margin under $30"
+  ],
+  "img": "assets/products/12.jpg",
+  "desc": "The budget-friendly pullover hoodie with the badge printed on the front \u2014 the lowest-cost hoodie in the lineup."
+ },
+ {
+  "n": 13,
+  "cat": "hoodies",
+  "title": "Heavy Blend Hoodie \u2014 Gildan 18500",
+  "sell": "39.95",
+  "badges": [
+   "Logo print",
+   "Heavy Blend"
+  ],
+  "img": "assets/products/13.jpg",
+  "desc": "The same Gildan 18500 Heavy Blend through Printify \u2014 the premium listing of the pullover, badge printed on the front."
+ },
+ {
+  "n": 14,
+  "cat": "hoodies",
+  "title": "Crewneck Sweatshirt",
+  "sell": "34.95",
+  "badges": [
+   "Logo print",
+   "Crewneck"
+  ],
+  "img": "assets/products/14.jpg",
+  "desc": "The no-hood layer \u2014 clean crewneck sweatshirt with the badge printed on the front."
+ },
+ {
+  "n": 15,
+  "cat": "hoodies",
+  "title": "Zip Hoodie",
+  "sell": "49.95",
+  "badges": [
+   "Logo print",
+   "Full zip"
+  ],
+  "img": "assets/products/15.jpg",
+  "desc": "The top of the warm-layer range \u2014 full-zip hoodie, easy on and off between stops, badge printed on the front."
+ },
+ {
+  "n": 16,
+  "cat": "accessories",
+  "title": "Cotton Canvas Tote Bag \u2014 Liberty Bags OAD113",
+  "sell": "19.95",
+  "badges": [
+   "Logo print",
+   "Canvas tote"
+  ],
+  "img": "assets/products/16.jpg",
+  "desc": "Sturdy cotton canvas tote with the badge printed on the side \u2014 groceries, paperwork, or a spare layer in the car."
+ },
+ {
+  "n": 17,
+  "cat": "accessories",
+  "title": "Ceramic Mug \u2014 11 oz",
+  "sell": "16.95",
+  "badges": [
+   "Logo print",
+   "11 oz ceramic"
+  ],
+  "img": "assets/products/17.jpg",
+  "desc": "The pre-shift coffee mug, badge printed on the side. The cheapest hard good in the catalogue."
+ },
+ {
+  "n": 18,
+  "cat": "accessories",
+  "title": "Custom Die-Cut Stickers",
+  "sell": "4.95",
+  "badges": [
+   "Die-cut",
+   "Priced each"
+  ],
+  "img": "assets/products/18.jpg",
+  "desc": "The paisley badge cut to shape \u2014 for the bumper, the delivery bag, the laptop. Priced per sticker, order as few as one."
+ }
+]
