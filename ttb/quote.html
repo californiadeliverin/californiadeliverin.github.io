@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get a quote — True Tech Buyers</title>
+<meta name="description" content="Tell True Tech Buyers what you have and get a real quote. Mail it in, get paid by Zelle or Cash App.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><span class="mark">TT</span><span class="name">TRUE TECH <span>BUYERS</span></span></a>
+    <nav class="links">
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#buy">What we buy</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom:10px">
+    <div class="wrap">
+      <span class="pill">Free quote</span>
+      <h1>Get a quote</h1>
+      <p class="sub">Fill this out and your quote request opens as an email, ready to send. We reply with a real number for your device. Asking costs nothing.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:10px">
+    <div class="wrap">
+      <form class="quote" id="qform">
+        <div class="row2">
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" required placeholder="First and last"></div>
+          <div class="field"><label for="zelle">Zelle or Cash App <span>(how you'd like to get paid)</span></label><input id="zelle" name="zelle" placeholder="name / $handle / phone or email"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="email">Email <span>(we reply here)</span></label><input id="email" name="email" type="email" required placeholder="you@example.com"></div>
+          <div class="field"><label for="phone">Phone or text number <span>(optional)</span></label><input id="phone" name="phone" placeholder="(555) 555-5555"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="type">Device type</label>
+            <select id="type" name="type" required>
+              <option value="">Choose…</option>
+              <option>Phone</option><option>Laptop / MacBook</option><option>Smartwatch</option>
+              <option>Game console</option><option>Tablet / iPad</option><option>Smart glasses</option><option>Other</option>
+            </select></div>
+          <div class="field"><label for="model">Brand and model</label><input id="model" name="model" required placeholder="e.g. iPhone 15 Pro Max"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="cap">Storage / size</label><input id="cap" name="cap" placeholder="e.g. 256GB"></div>
+          <div class="field"><label for="carrier">Carrier / lock</label>
+            <select id="carrier" name="carrier">
+              <option>Unlocked</option><option>Carrier locked</option><option>Not sure</option><option>N/A</option>
+            </select></div>
+        </div>
+        <div class="field"><label for="cond">Condition</label>
+          <select id="cond" name="cond" required>
+            <option value="">Choose…</option>
+            <option>New / sealed</option><option>Like new</option><option>Good, light wear</option>
+            <option>Fair, heavy wear</option><option>Cracked screen or back</option><option>Not working / for parts</option>
+          </select></div>
+        <div class="field"><label for="notes">Anything else <span>(box, charger, iCloud status, what's wrong with it)</span></label><textarea id="notes" name="notes" rows="3" placeholder="Example: comes with box, no iCloud lock, tiny scratch on back"></textarea></div>
+        <div class="field"><label for="pics">Photos</label><p style="color:var(--muted); font-size:14px">Add 2 or 3 photos of the device to the email before you send it. Photos get you a sharper number.</p></div>
+        <button class="btn big" type="submit">Build my quote email</button>
+        <div class="sent" id="sent">Your email app should have opened with everything filled in. Add your photos and hit send. If nothing opened, email the details to shadrickbriggs409@fo.wajo.ai.</div>
+      </form>
+      <p class="fine" style="text-align:center">Asking for a quote doesn't commit you to anything. Your price is agreed in writing before anything ships.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap"><b>TRUE TECH BUYERS</b> · get a quote, mail it in, get paid · <a href="index.html">Back to home</a></div>
+</footer>
+
+<script>
+document.getElementById('qform').addEventListener('submit', function(e){
+  e.preventDefault();
+  var f = e.target;
+  var g = function(id){ return (f[id].value || '').trim(); };
+  var subject = 'Quote request: ' + g('model') + (g('cap') ? ' ' + g('cap') : '');
+  var body =
+    'QUOTE REQUEST - True Tech Buyers\n\n' +
+    'Name: ' + g('name') + '\n' +
+    'Email: ' + g('email') + '\n' +
+    'Phone/text: ' + (g('phone') || 'not given') + '\n' +
+    'Zelle or Cash App: ' + (g('zelle') || 'will confirm') + '\n\n' +
+    'DEVICE\n' +
+    'Type: ' + g('type') + '\n' +
+    'Model: ' + g('model') + '\n' +
+    'Storage: ' + (g('cap') || 'n/a') + '\n' +
+    'Carrier: ' + g('carrier') + '\n' +
+    'Condition: ' + g('cond') + '\n' +
+    'Notes: ' + (g('notes') || 'none') + '\n\n' +
+    '(Photos: attach 2-3 pictures of the device before sending.)';
+  var url = 'mailto:shadrickbriggs409@fo.wajo.ai?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  window.location.href = url;
+  document.getElementById('sent').style.display = 'block';
+});
+</script>
+</body>
+</html>
