@@ -173,5 +173,4 @@ footer.site a:hover{text-shadow:0 0 12px rgba(255,181,46,.7)}
 .sweepsteps a{color:var(--sun1);font-weight:700}
 .sweepfine{font-size:.75rem;color:#9d8fc4;margin-top:18px;max-width:760px}
 .sweep .social-row{justify-content:flex-start}
-.hero .mascot{position:absolute;right:5%;bottom:26px;width:185px;height:185px;border-radius:50%;object-fit:cover;object-position:center top;border:4px solid var(--sun1);box-shadow:0 0 40px rgba(255,122,26,.55);z-index:2}
-@media(max-width:760px){.hero .mascot{width:110px;height:110px;bottom:16px;right:5%}.sweep-art{width:100%;transform:none}}
+@media(max-width:760px){.sweep-art{width:100%;transform:none}}
