@@ -6,7 +6,8 @@
   "Comfort & food",
   "Clean & fresh",
   "Organize & extras",
-  "Driver wear"
+  "Driver wear",
+  "Car signs"
  ],
  "buckets": {
   "The book": [
@@ -623,6 +624,88 @@
     "price": "9.99",
     "desc": "Packs flat, keeps the shift dry.",
     "cat": "Driver wear"
+   }
+  ],
+  "Car signs": [
+   {
+    "sku": "CD-MAG-DD-001",
+    "name": "DoorDash Magnetic Door Sign",
+    "price": "34.95",
+    "desc": "Bright red magnetic door sign styled like the DoorDash look. Slap it on when you're on the clock, pull it off when you're off. Customers spot you instantly. Weather-resistant, removes clean.",
+    "cat": "Car signs",
+    "img": "assets/mag-doordash.png"
+   },
+   {
+    "sku": "CD-MAG-UE-001",
+    "name": "Uber Eats Magnetic Door Sign",
+    "price": "34.95",
+    "desc": "Sleek black-and-green magnetic door sign styled like the Uber Eats look. Slap it on when you're on the clock, pull it off when you're off. Weather-resistant, removes clean.",
+    "cat": "Car signs",
+    "img": "assets/mag-ubereats.png"
+   },
+   {
+    "sku": "CD-MAG-GH-001",
+    "name": "Grubhub Magnetic Door Sign",
+    "price": "34.95",
+    "desc": "Bold orange magnetic door sign styled like the Grubhub look. Slap it on when you're on the clock, pull it off when you're off. Weather-resistant, removes clean.",
+    "cat": "Car signs",
+    "img": "assets/mag-grubhub.png"
+   },
+   {
+    "sku": "CD-MAG-IC-001",
+    "name": "Instacart Magnetic Door Sign",
+    "price": "34.95",
+    "desc": "Fresh green magnetic door sign styled like the Instacart look. Slap it on when you're on the clock, pull it off when you're off. Weather-resistant, removes clean.",
+    "cat": "Car signs",
+    "img": "assets/mag-instacart.png"
+   },
+   {
+    "sku": "CD-MAG-AMZ-001",
+    "name": "Amazon Flex Magnetic Door Sign",
+    "price": "34.95",
+    "desc": "Deep navy magnetic door sign styled like the Amazon Flex look. Slap it on when you're on the clock, pull it off when you're off. Weather-resistant, removes clean.",
+    "cat": "Car signs",
+    "img": "assets/mag-amazonflex.png"
+   },
+   {
+    "sku": "CD-ROOF-DD-001",
+    "name": "DoorDash LED Roof Sign",
+    "price": "44.95",
+    "desc": "Light-up rooftop sign in the DoorDash red. Glows bright so customers spot your car fast at night. One charge runs a full shift, charges by USB, mounts to the roof in minutes.",
+    "cat": "Car signs",
+    "img": "assets/roof-doordash.png"
+   },
+   {
+    "sku": "CD-ROOF-UE-001",
+    "name": "Uber Eats LED Roof Sign",
+    "price": "44.95",
+    "desc": "Light-up rooftop sign in the Uber Eats green. Glows bright so customers spot your car fast at night. One charge runs a full shift, charges by USB, mounts to the roof in minutes.",
+    "cat": "Car signs",
+    "img": "assets/roof-ubereats.png"
+   },
+   {
+    "sku": "CD-ROOF-GH-001",
+    "name": "Grubhub LED Roof Sign",
+    "price": "44.95",
+    "desc": "Light-up rooftop sign in the Grubhub orange. Glows bright so customers spot your car fast at night. One charge runs a full shift, charges by USB, mounts to the roof in minutes.",
+    "cat": "Car signs",
+    "img": "assets/roof-grubhub.png"
+   },
+   {
+    "sku": "CD-ROOF-IC-001",
+    "name": "Instacart LED Roof Sign",
+    "price": "44.95",
+    "desc": "Light-up rooftop sign in the Instacart green. Glows bright so customers spot your car fast at night. One charge runs a full shift, charges by USB, mounts to the roof in minutes.",
+    "cat": "Car signs",
+    "img": "assets/roof-instacart.png"
+   },
+   {
+    "sku": "CD-ROOF-AMZ-001",
+    "name": "Amazon Flex LED Roof Sign",
+    "price": "44.95",
+    "desc": "Light-up rooftop sign in the Amazon Flex navy. Glows bright so customers spot your car fast at night. One charge runs a full shift, charges by USB, mounts to the roof in minutes.",
+    "cat": "Car signs",
+    "img": "assets/roof-amazonflex.png"
    }
   ]
  }
